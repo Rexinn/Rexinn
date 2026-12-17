@@ -36,5 +36,3 @@
 [discord]: https://discord.com/users/797030756500111360
 
 
-![](https://komarev.com/ghpvc/?username=Rexinn&color=red&style=flat-square)
-
