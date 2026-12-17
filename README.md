@@ -3,7 +3,7 @@
 
 ### Spotify Playing :headphones:
 
-[<img src="https://spotify-github-profile.vercel.app/api/view?uid=yigiterbil07&cover_image=true&theme=novatorem" alt="codeSTACKr Spotify Playing" width="350" />](https://open.spotify.com/user/yigiterbil07?si=cbcdf3e908b9494b)
+[<img src="https://spotify-github-profile.vercel.app/api/view?uid=yigiterbil07&cover_image=true&theme=novatorem" alt="codeSTACKr Spotify Playing" width="350" />](https://open.spotify.com/user/k2eklt0xu5olds0nt5wwohnq7?si=SWR17yFLQQyYYlXcHi8vig&utm_source=copy-link)
 
 
 
